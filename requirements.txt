@@ -1,7 +1,7 @@
-streamlit==1.60.0
-starlette<0.40.0
-pandas==3.0.3
-numpy==2.4.6
-joblib==1.5.3
-scikit-learn==1.9.0
-matplotlib==3.11.0
+streamlit==1.38.0
+starlette==0.38.2
+pandas==2.2.2
+numpy==1.26.4
+joblib==1.4.2
+scikit-learn==1.5.1
+matplotlib==3.9.2
